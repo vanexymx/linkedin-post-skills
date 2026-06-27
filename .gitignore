@@ -1,0 +1,17 @@
+# Personal content — this repo ships the tooling, not your corpus.
+# Your voice samples and generated posts stay local.
+linkedin-studio/voice/*
+linkedin-studio/posts/*
+
+# ...but keep the folders and their docs in the repo.
+!linkedin-studio/voice/README.md
+!linkedin-studio/posts/README.md
+
+# macOS
+.DS_Store
+
+# Editor / misc
+*.swp
+*~
+.idea/
+.vscode/
